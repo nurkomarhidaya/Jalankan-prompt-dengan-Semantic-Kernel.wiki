@@ -42,4 +42,7 @@ result = await kernel.InvokeAsync(activitiesFunction, arguments);
 Console.WriteLine(result);
 ```
 
+Bahasa templat prompt Kernel Semantik memudahkan untuk menambahkan fitur berbasis AI ke aplikasi Anda menggunakan bahasa alami. Dengan dukungan untuk variabel, panggilan fungsi, dan parameter, Anda dapat membuat templat yang dapat digunakan kembali dan dinamis tanpa kode yang rumit. Ini adalah cara sederhana namun ampuh untuk membangun aplikasi yang lebih cerdas dan lebih mudah beradaptasi.
+
+
 
