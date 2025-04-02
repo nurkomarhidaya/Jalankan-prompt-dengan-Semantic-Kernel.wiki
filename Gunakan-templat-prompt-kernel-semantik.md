@@ -25,7 +25,8 @@ Untuk menjalankan prompt Anda, Anda harus terlebih dahulu membuat objek dari pro
 
 contohnya:KernelFunctionkernel.CreateFunctionFromPromptKernelArgumentsInvokeAsyncInvokeAsyncKernelFunction
 
-``` C#
+C#
+``` 
 string city = "Rome";
 var prompt = "I'm visiting {{$city}}. What are some activities I should do today?";
 
