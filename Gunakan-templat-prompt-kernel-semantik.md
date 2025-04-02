@@ -6,3 +6,6 @@ Bahasa ini memungkinkan Anda untuk menyertakan variabel, memanggil fungsi ekster
 
 Untuk menggunakan variabel dalam prompt Anda, Anda menggunakan sintaks. Spasi diabaikan, jadi Anda juga dapat menggunakan jika Anda mau. Berikut adalah contoh templat prompt yang menggunakan variabel :{{$variableName}}{{ $variableName }}city
 
+> I'm traveling to {{$city}}. What is the best way to get around and explore the city?
+
+
