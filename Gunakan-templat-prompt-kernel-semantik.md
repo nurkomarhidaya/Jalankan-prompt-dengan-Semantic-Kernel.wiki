@@ -12,6 +12,33 @@ Untuk memanggil fungsi dan menggunakan hasilnya dalam prompt Anda, gunakan sinta
 
 > The weather today is {{weather.getForecast}}
 
+Anda juga dapat meneruskan parameter ke fungsi, baik menggunakan variabel atau nilai hardcoded. Misalnya, jika mengambil nama kota sebagai input, Anda dapat menggunakan contoh berikut:weather.getForecast
 
+```
+The weather today in {{$city}} is {{weather.getForecast $city}}.
+The weather today in Barcelona is {{weather.getForecast "Barcelona"}}.
+```
+
+# Menjalankan templat prompt
+
+Untuk menjalankan prompt Anda, Anda harus terlebih dahulu membuat objek dari prompt menggunakan . Kemudian Anda dapat membuat objek yang berisi variabel apa pun, dan memanggil fungsi Anda menggunakan . Anda dapat memanggil kernel itu sendiri atau pada objek. Berikut 
+
+contohnya:KernelFunctionkernel.CreateFunctionFromPromptKernelArgumentsInvokeAsyncInvokeAsyncKernelFunction
+
+``` C#
+string city = "Rome";
+var prompt = "I'm visiting {{$city}}. What are some activities I should do today?";
+
+var activitiesFunction = kernel.CreateFunctionFromPrompt(prompt);
+var arguments = new KernelArguments { ["city"] = city };
+
+// InvokeAsync on the KernelFunction object
+var result = await activitiesFunction.InvokeAsync(kernel, arguments);
+Console.WriteLine(result);
+
+// InvokeAsync on the kernel object
+result = await kernel.InvokeAsync(activitiesFunction, arguments);
+Console.WriteLine(result);
+```
 
 
