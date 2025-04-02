@@ -8,4 +8,10 @@ Untuk menggunakan variabel dalam prompt Anda, Anda menggunakan sintaks. Spasi di
 
 > I'm traveling to {{$city}}. What is the best way to get around and explore the city?
 
+Untuk memanggil fungsi dan menggunakan hasilnya dalam prompt Anda, gunakan sintaks {{namespace.functionName}}. Misalnya, jika Anda memiliki fungsi , Anda dapat menulis:weather.getForecast
+
+> The weather today is {{weather.getForecast}}
+
+
+
 
