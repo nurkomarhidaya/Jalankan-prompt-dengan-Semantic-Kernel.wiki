@@ -3,15 +3,15 @@ Dalam latihan ini, Anda membuat templat permintaan Handlebars yang akan memfilte
 1. Buka proyek Visual Studio Code yang Anda buat dalam latihan sebelumnya.
 2. Di terminal, masukkan perintah berikut untuk menginstal paket templat Setang:
 
-dotnet add package Microsoft.SemanticKernel.PromptTemplates.Handlebars --version 1.30.0
+   dotnet add package Microsoft.SemanticKernel.PromptTemplates.Handlebars --version 1.30.0
 
 3. Buka file Program.cs.
 
-Anda dapat menghapus kode yang Anda tambahkan dari latihan sebelumnya.
+   Anda dapat menghapus kode yang Anda tambahkan dari latihan sebelumnya.
 
 4. Tambahkan arahan berikut ke file Program.cs:using
 
-using Microsoft.SemanticKernel.PromptTemplates.Handlebars;
+   using Microsoft.SemanticKernel.PromptTemplates.Handlebars;
 
 5. Tambahkan kode berikut untuk membuat prompt templat Handlebars:
 
