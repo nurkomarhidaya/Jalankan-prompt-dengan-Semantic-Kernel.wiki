@@ -42,3 +42,57 @@ string prompt = """
     """;
     ```
 ```
+
+6. Buat input prompt dan argumen kernel dengan kode berikut:
+
+C#
+```
+string input = "I want to travel from June 1 to July 22. I want to go to Greece. I live in Chicago.";
+
+// Create the kernel arguments
+var arguments = new KernelArguments { ["input"] = input };
+```
+
+7. Buat konfigurasi templat prompt dengan kode berikut:
+
+C#
+```
+// Create the prompt template config using handlebars format
+var templateFactory = new HandlebarsPromptTemplateFactory();
+var promptTemplateConfig = new PromptTemplateConfig()
+{
+    Template = prompt,
+    TemplateFormat = "handlebars",
+    Name = "FlightPrompt",
+};
+```
+
+8. Buat dan panggil prompt fungsi dengan kode berikut:
+
+C#
+```
+// Invoke the prompt function
+var function = kernel.CreateFunctionFromPrompt(promptTemplateConfig, templateFactory);
+var response = await kernel.InvokeAsync(function, arguments);
+Console.WriteLine(response);
+```
+
+9. Jalankan kode dengan memasukkan ke terminal.dotnet run
+
+Anda akan melihat respons yang mirip dengan output berikut:
+
+```
+Origin: Chicago
+Destination: Greece
+Depart: 06/01/2022
+Return: 07/22/2022
+```
+
+Dengan menggunakan templat prompt, LLM dapat mengurai input pengguna dan mengembalikan informasi yang diinginkan dalam format yang ditentukan. Fungsi ini kemudian dapat digunakan untuk meneruskan informasi perjalanan ke sistem pemesanan untuk menyarankan penerbangan, hotel, dan lainnya. Aplikasi untuk fungsi prompt tidak ada habisnya. Kerja bagus!
+
+
+
+
+
+
+
